@@ -1,4 +1,4 @@
-### VIRTUAL FASHION MIRROR
+### VIRTUAL FASHION MIRROR (Under $250!)
 
 A whole new way to experience fashion. A smart mirror that lets ppl try fits digitally, explore clothing collections and preview different looks in real time. No changing rooms, no outfit swaps, just step in and try it out.
 
