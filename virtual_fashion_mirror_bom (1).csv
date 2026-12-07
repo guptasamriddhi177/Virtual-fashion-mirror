@@ -1,0 +1,9 @@
+﻿Category,Product name,Quantity,Supplier,Product link,"Price (USD, approx.)",Price (INR),Why needed
+Display,Acer PM161Q-B1 16-inch Full HD portable monitor,1,Amazon India,https://www.amazon.in/s?k=Acer+PM161Q-B1+16+inch+monitor,77.77,6999,Main screen for the virtual outfit preview
+Camera,Zebronics Zeb-Ultimate Pro 1080p webcam,1,Amazon India,https://www.amazon.in/s?k=Zebronics+Zeb-Ultimate+Pro+1080p+webcam,17.77,1599,Captures the user for body-position tracking and virtual try-on
+Mirror,"AHANDMAKER two-way mirror acrylic sheets, 12x12 inch pack",1,Ubuy India,https://www.ubuy.co.in/product/UCVIG0GH6-ahandmaker-8-pack-12x12-inch-two-way-mirror-acrylic-sheets-infinity-see-through-glass-for-smart-mirror-diy-home-decor-magic-project-teleprompter,37.34,3361,Semi-transparent reflective layer in front of the display
+Lighting,"WS2812B 5V RGB addressable LED strip, 1 metre",1,Roboman,https://roboman.in/product/ws2812b-60led-mtr-1m-dc-5v-addressable-led-strip-roll-non-waterproof-1-meter/,2.77,249,Adds controlled lighting around the mirror
+Electronics,"Dot PCB prototyping board, 4x6 inch",1,Probots India,https://probots.co.in/dot-pcb-prototyping-board-with-glass-epoxy-4-x-6.html,1.1,99,Prototype board for connecting supporting electronics
+Power,NOVEL 5V 1A industrial-grade SMPS power adapter,1,Robocraze,https://robocraze.com/products/novel-5v-1amp-industrial-grade-smps-power-adapter,1.36,122,Powers low-voltage lighting and supporting electronics; verify current requirements before final wiring
+Structure,"Frame, mounting supports and enclosure materials",1,Local fabrication / 3D printing,Not a single retail listing; locally sourced/fabricated,13.33,1200,"Holds the display, mirror layer, camera and electronics"
+,ESTIMATED TOTAL,,,,151.43,13629,"USD conversion estimated at ₹90 per $1; excludes shipping, taxes and any reused computer/processing unit"
