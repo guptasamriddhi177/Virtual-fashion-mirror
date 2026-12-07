@@ -4,6 +4,8 @@ VIRTUEMIRRI is a smart virtual fashion mirror that lets ppl try out different ou
 
 The whole idea is to combine fashion, computer vision, custom-built hardware and software into one physical product. It's not just a random app running on a screen. There's an entire electronics and mechanical system behind it, with a custom PCB, 3D-designed enclosure, firmware, virtual try-on software and even a retailer dashboard.
 
+<img width="596" height="896" alt="a72ba41b-34c4-4920-8e79-d59a1ce81111_thumb" src="https://github.com/user-attachments/assets/64bc8395-31e8-40c3-b8c3-5d6c9b25cda8" />
+
 **THE BUILD**
 
 Custom PCB: Designed the circuit architecture from scratch, worked on KiCad schematics, PCB layout, component placement and routing. Basically, the electronics have their own custom-designed board instead of relying entirely on ready-made circuits.
@@ -19,6 +21,8 @@ Firmware: Worked on the hardware-control side, including initialisation, periphe
 Software: This is where the virtual try-on experience happens. It includes real-time camera integration, body tracking, outfit rendering and digital clothing previews.
 
 Retailer Dashboard: Also includes a dedicated interface for retailers to upload, organise, manage and showcase their clothing collections. So the system isn't limited to just the customer-facing side.
+
+<img width="720" height="560" alt="c291b246-ef7b-4730-9798-b1d6605f79d3_thumb" src="https://github.com/user-attachments/assets/fbd8507d-0f67-494b-96eb-6ed89709c58e" />
 
 **HOW TO BUILD IT**
 
