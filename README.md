@@ -1,5 +1,5 @@
 **VIRTUEMIRRI 🪞**
-
+**Vestra**
 VIRTUEMIRRI is a smart virtual fashion mirror that lets ppl try out different outfits digitally without actually changing clothes. Basically, you walk up to the mirror, explore a clothing collection, select a fit and preview how it looks through a live camera interface. No changing rooms, no outfit swapping, no hassle.
 
 The whole idea is to combine fashion, computer vision, custom-built hardware and software into one physical product. It's not just a random app running on a screen. There's an entire electronics and mechanical system behind it, with a custom PCB, 3D-designed enclosure, firmware, virtual try-on software and even a retailer dashboard.
