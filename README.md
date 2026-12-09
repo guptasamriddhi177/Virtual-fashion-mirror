@@ -31,7 +31,7 @@ No wardrobe explosion required. No 17 outfit changes. Just fashion + technology 
 
 This isn't just a random UI concept sitting in a Figma file. It's an actual built project, combining hardware, software, digital interfaces and virtual fashion technology.
 
-And yes, the entire build came in at under $250.
+And yes, the entire build came in at under $300.
 
 **WHY DID I MAKE THIS?**
 
