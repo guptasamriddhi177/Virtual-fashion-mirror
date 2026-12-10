@@ -28,7 +28,22 @@ I have provided these things
 
 •The firmware(obv:))
 
-*And gerbers and drill files too!!
+How to upload the firmware?
+
+Raspberry Pi CM4
+  └─ official/reference CM4 carrier board
+       ├─ HDMI OUT ───────────────> Acer display HDMI IN
+       ├─ USB host ───────────────> Logitech C920e webcam
+       ├─ USB host ───────────────> ESP32-S3 USB port on VESTRA PCB
+       └─ Linux / VESTRA_Fit / retailer bridge
+
+ESP32-S3-DevKitC-1 on VESTRA PCB
+  ├─ J2 ─────────────────────────> rotary encoder
+  ├─ J3 ─────────────────────────> four buttons
+  ├─ J4 ─────────────────────────> WS2812B LED strip
+  └─ USB serial ─────────────────> Raspberry Pi CM4 carrier USB host
+
+And there are gerbers and drill files too!!
 
 So just look it up! Try to learn by that too! 
 
