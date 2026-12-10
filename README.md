@@ -1,40 +1,47 @@
-**VIRTUAL FASHION MIRROR**
-<img width="960" height="720" alt="69834ad6-1184-4e90-9233-7c168f3df10e_thumb" src="https://github.com/user-attachments/assets/19e77b70-92fd-43eb-aa04-1f10558ca763" />
+**VIRTUEMIRRI(VESTRA)**
 
-<img width="720" height="405" alt="dbaaffde-7425-47c0-8a2c-c609a0910c28_thumb" src="https://github.com/user-attachments/assets/8ceb6252-4b4e-44e5-937c-c3efa3765baa" />
 
-okay so basically a mirror but make it ✨tech✨
+OHK SO..... EVER THOUGHT OF CHANGING CLOTHES WITHOUT ACTUALLY CHANGING THEM?
+That's My Idea!
 
-Ever stood in front of your wardrobe for 45 minutes just to wear the same outfit again? Yeah. This project is kinda here for that.
+<img width="960" height="720" alt="69834ad6-1184-4e90-9233-7c168f3df10e_thumb" src="https://github.com/user-attachments/assets/1a1bc914-03fd-4ed8-8449-f919404c161d" />
 
-Virtual Fashion Mirror is a smart mirror that lets ppl try outfits digitally, explore different clothing collections and see how different looks work without actually changing clothes every 2 seconds.
+**OK SO WHAT DOES THIS ACTUALLY DO?**
 
-Basically, your mirror got a software upgrade.
+It does a LOT!
 
-**WHAT DOES THIS THING EVEN DO?**
+ •Have a mirror bounded by a wooden frame so that it stays like a normal mirror
 
-- Lets you digitally try different outfits.
-- Helps you explore clothing collections.
-- Gives you a virtual preview of different looks.
-- Makes outfit exploration way less annoying.
-- Brings fashion and technology together instead of making them exist in completely different universes.
+ •But the cool part? It has a pcb integrated into that so It works 🌟Techy🌟
 
-**HOW DOES IT WORK?**
+<img width="720" height="405" alt="dbaaffde-7425-47c0-8a2c-c609a0910c28_thumb" src="https://github.com/user-attachments/assets/e9eceaa0-f093-467c-8a82-503da414fb69" />
 
-The mirror combines its hardware and software to create a virtual fashion experience. You interact with the system, explore clothing options and preview different outfits through the mirror interface.
 
-No wardrobe explosion required. No 17 outfit changes. Just fashion + technology doing their thing.
+**HOW to build this up????**
+I have provided these things
 
-<img width="711" height="1043" alt="5a068349-649c-4bf4-8f9b-321697fd601d_thumb" src="https://github.com/user-attachments/assets/7f9dd8af-bcbc-4385-af4b-9ae95eb68471" />
+•The CAD to visualise 
 
-**WHAT WENT INTO IT?**
+•The PCB model(ready to fabricate)
 
-This isn't just a random UI concept sitting in a Figma file. It's an actual built project, combining hardware, software, digital interfaces and virtual fashion technology.
+•The BOM(Actual)
 
-And yes, the entire build came in at under $300.
+•The firmware(obv:))
 
-**WHY DID I MAKE THIS?**
+*And gerbers and drill files too!!
 
-Because fashion technology has SO much potential, and I wanted to experiment with bringing digital outfit experiences into something ppl could actually interact with.
+So just look it up! Try to learn by that too! 
 
-It's basically me asking: what if getting dressed involved a little less chaos and a little more technology:)))))))
+<img width="711" height="1043" alt="5a068349-649c-4bf4-8f9b-321697fd601d_thumb" src="https://github.com/user-attachments/assets/6479f0ff-913b-4e33-a5b6-f7ec47fa9225" />
+
+<img width="720" height="1570" alt="7230b659-b59a-4ccf-bbad-543f004c8b4d_thumb" src="https://github.com/user-attachments/assets/ea4e6c78-ff01-47e3-bee0-e3e714e01a21" />
+
+**WHY I BUILD THIS UP??**
+
+•Local retailer get a chance to have virtual mirrors access
+
+•Cheap and not luxury
+
+•Works for everyone:)
+
+**Ok so Thank you! That's all :)**
