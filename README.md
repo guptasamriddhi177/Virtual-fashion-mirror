@@ -55,7 +55,7 @@ So just look it up! Try to learn by that too!
 
 •Local retailer get a chance to have virtual mirrors access
 
-•Cheap and not luxury
+•A little expensive but worth it (normal stuff in the store such as display for cctvs only add up to $600, so why not choose this aswell?)
 
 •Works for everyone:)
 
