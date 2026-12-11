@@ -184,6 +184,8 @@ The app should:
 - Read the ESP32 controls
 - Control the LED strip
 
+<img width="716" height="886" alt="5ff37c6b-c6be-44c5-aa24-c647a08c543e_thumb" src="https://github.com/user-attachments/assets/ade36879-894a-4674-aa61-fc3a14f85921" />
+
 ## Quick Troubleshooting
 
 ### ESP32 not detected
