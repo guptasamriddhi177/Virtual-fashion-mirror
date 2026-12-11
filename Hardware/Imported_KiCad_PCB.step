@@ -1,8 +1,5 @@
 ISO-10303-21;
 HEADER;
-FILE_DESCRIPTION(('PCBEditor PCB assembly: board and component models'),'2;1');
-FILE_NAME('Imported_KiCad_PCB.step','2026-12-11T18:01:42',('PCBEditor'),('PCBEditor'),'PCBEditor 1.0','PCBEditor 1.0','');
-FILE_SCHEMA(('AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }'));
 ENDSEC;
 DATA;
 #1=APPLICATION_CONTEXT('core data for automotive mechanical design processes');
