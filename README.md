@@ -47,9 +47,8 @@ And there are gerbers and drill files too!!
 
 So just look it up! Try to learn by that too! 
 
-<img width="711" height="1043" alt="5a068349-649c-4bf4-8f9b-321697fd601d_thumb" src="https://github.com/user-attachments/assets/6479f0ff-913b-4e33-a5b6-f7ec47fa9225" />
+<img width="720" height="1246" alt="2bedc36e-471a-4ac8-b58b-6381081e9cb5_thumb" src="https://github.com/user-attachments/assets/b5d88ca6-3c8d-408b-bbad-948a40962059" />
 
-<img width="720" height="1570" alt="7230b659-b59a-4ccf-bbad-543f004c8b4d_thumb" src="https://github.com/user-attachments/assets/ea4e6c78-ff01-47e3-bee0-e3e714e01a21" />
 
 **WHY I BUILD THIS UP??**
 
@@ -58,5 +57,8 @@ So just look it up! Try to learn by that too!
 •A little expensive but worth it (normal stuff in the store such as display for cctvs only add up to $600, so why not choose this aswell?)
 
 •Works for everyone:)
+
+<img width="510" height="380" alt="a34ebdca-7fcd-448a-962e-29cd58367c23_thumb" src="https://github.com/user-attachments/assets/961c2b5b-dd12-46aa-9651-7586afbb0415" />
+
 
 **Ok so Thank you! That's all :)**
