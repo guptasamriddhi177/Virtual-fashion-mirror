@@ -1,64 +1,269 @@
-**VIRTUEMIRRI(VESTRA)**
+# VESTRA Virtual Mirror
+
+VESTRA is basically a smart mirror project.
+
+It uses a camera to capture you, shows the output on a display, and lets you control stuff using buttons, a rotary knob, and RGB LEDs.
+
+![69834ad6-1184-4e90-9233-7c168f3df10e_thumb](https://github.com/user-attachments/assets/96daa467-923a-439b-a203-4f035fcef681)
+
+<img width="720" height="1246" alt="2bedc36e-471a-4ac8-b58b-6381081e9cb5_thumb" src="https://github.com/user-attachments/assets/f695cd82-e5f9-4318-aa32-27c8b5216100" />
+
+## How It Works
+
+The project has two main boards:
+
+- **CM4:** the main brain. Runs Linux, camera, software, and display.
+- **ESP32 PCB:** handles buttons, encoder, status LED, and WS2812B LEDs.
+
+```text
+CM4 HDMI ─────> Display
+CM4 USB ──────> Webcam
+CM4 USB ──────> ESP32
+
+ESP32:
+GPIO4–6  ─────> Rotary encoder
+GPIO7–10 ─────> Buttons
+GPIO11   ─────> WS2812B LEDs
+GPIO12   ─────> Status LED
+```
+
+Basically:
+
+```text
+CM4 = brain
+ESP32 = buttons + lights
+Webcam = sees you
+Display = shows you
+LEDs = makes it look cool
+```
 
 
-OHK SO..... EVER THOUGHT OF CHANGING CLOTHES WITHOUT ACTUALLY CHANGING THEM?
-That's My Idea!
+## Main Parts
 
-<img width="960" height="720" alt="69834ad6-1184-4e90-9233-7c168f3df10e_thumb" src="https://github.com/user-attachments/assets/1a1bc914-03fd-4ed8-8449-f919404c161d" />
+- Raspberry Pi Compute Module 4
+- CM4 carrier board
+- HDMI display
+- Logitech C920e webcam
+- ESP32-S3-DevKitC-1-N8R8
+- Rotary encoder
+- Four pushbuttons
+- WS2812B LED strip
+- 74AHCT1G125 level shifter
+- Separate 5 V LED power supply
+- Custom VESTRA PCB
+- Wooden frame
 
-**OK SO WHAT DOES THIS ACTUALLY DO?**
+## GPIO Map
 
-It does a LOT!
+| GPIO | Job |
+|---:|---|
+| GPIO4 | Encoder A |
+| GPIO5 | Encoder B |
+| GPIO6 | Encoder press |
+| GPIO7 | Button 1 |
+| GPIO8 | Button 2 |
+| GPIO9 | Button 3 |
+| GPIO10 | Button 4 |
+| GPIO11 | LED data |
+| GPIO12 | Status LED |
 
- •Have a mirror bounded by a wooden frame so that it stays like a normal mirror
+## Setup
 
- •But the cool part? It has a pcb integrated into that so It works TECHY
+### 1. CM4
 
-<img width="720" height="405" alt="dbaaffde-7425-47c0-8a2c-c609a0910c28_thumb" src="https://github.com/user-attachments/assets/e9eceaa0-f093-467c-8a82-503da414fb69" />
+1. Put the CM4 on the carrier.
+2. Add the microSD card.
+3. Add the heatsink.
+4. Connect power.
+5. Connect HDMI to the display.
+6. Connect the webcam to USB.
 
+### 2. ESP32 PCB
 
-**HOW to build this up????**
-I have provided these things
+1. Plug the ESP32 module into J1.
+2. Connect the encoder to J2.
+3. Connect the buttons to J3.
+4. Connect the LED strip to J4.
+5. Connect CM4 USB to ESP32 USB.
+6. Connect the separate 5 V LED supply.
 
-•The CAD to visualise 
+Important:
 
-•The PCB model(ready to fabricate)
+```text
+Do not power the LED strip from ESP32 3V3.
+```
 
-•The BOM(Actual)
+Use:
 
-•The firmware(obv:))
+```text
+5 V supply ─────> LED strip power
+ESP32 GPIO11 ───> level shifter ───> LED data
+GND ────────────> common ground
+```
 
-How to upload the firmware?
+## Install Software
 
-Raspberry Pi CM4
-  └─ official/reference CM4 carrier board
-       ├─ HDMI OUT ───────────────> Acer display HDMI IN
-       ├─ USB host ───────────────> Logitech C920e webcam
-       ├─ USB host ───────────────> ESP32-S3 USB port on VESTRA PCB
-       └─ Linux / VESTRA_Fit / retailer bridge
+```bash
+git clone <your-repository-url>
+cd VESTRA
+```
 
-ESP32-S3-DevKitC-1 on VESTRA PCB
-  ├─ J2 ─────────────────────────> rotary encoder
-  ├─ J3 ─────────────────────────> four buttons
-  ├─ J4 ─────────────────────────> WS2812B LED strip
-  └─ USB serial ─────────────────> Raspberry Pi CM4 carrier USB host
+Install firmware packages:
 
-And there are gerbers and drill files too!!
+```bash
+cd Hardware/Firmware
+pio pkg install
+```
 
-So just look it up! Try to learn by that too! 
+Build firmware:
 
-<img width="720" height="1246" alt="2bedc36e-471a-4ac8-b58b-6381081e9cb5_thumb" src="https://github.com/user-attachments/assets/b5d88ca6-3c8d-408b-bbad-948a40962059" />
+```bash
+pio run
+```
 
+Install software requirements:
 
-**WHY I BUILD THIS UP??**
+```bash
+cd ../../Software
+pip3 install -r requirements.txt
+```
 
-•Local retailer get a chance to have virtual mirrors access
+Keep passwords, Firebase keys, and API keys out of GitHub.
 
-•A little expensive but worth it (normal stuff in the store such as display for cctvs only add up to $600, so why not choose this aswell?)
+## Flash the ESP32
 
-•Works for everyone:)
+Connect:
 
-<img width="510" height="380" alt="a34ebdca-7fcd-448a-962e-29cd58367c23_thumb" src="https://github.com/user-attachments/assets/961c2b5b-dd12-46aa-9651-7586afbb0415" />
+```text
+CM4 USB ─────> ESP32 USB
+```
 
+Then run:
 
-**Ok so Thank you! That's all :)**
+```bash
+cd Hardware/Firmware
+pio device list
+pio run -t upload
+pio device monitor -b 115200
+```
+
+The ESP32 controls the buttons, encoder, LEDs, and talks to the CM4.
+
+## Backup Flashing
+
+If USB flashing acts weird, use J5 with a **3.3 V USB-UART adapter**.
+
+```text
+Adapter TX  ───> J5 RX
+Adapter RX  ───> J5 TX
+Adapter GND ───> J5 GND
+```
+
+For boot mode:
+
+1. Hold `ESP_IO0` low.
+2. Pulse `ESP_EN`.
+3. Upload firmware.
+4. Release `ESP_IO0`.
+
+Do not use 5 V UART. It can damage the ESP32.
+
+## Run the App
+
+```bash
+cd Software
+python3 main.py
+```
+
+The app should:
+
+- Detect the webcam
+- Capture the camera feed
+- Process the image
+- Show it on the display
+- Read the ESP32 controls
+- Control the LED strip
+
+## Quick Troubleshooting
+
+### ESP32 not detected
+
+- Try another USB cable.
+- Make sure it is a data cable.
+- Check the ESP32 is seated properly.
+- Run:
+
+```bash
+pio device list
+dmesg | tail -30
+```
+
+### LEDs not working
+
+- Check the separate 5 V supply.
+- Check common GND.
+- Make sure data goes into `DIN`.
+- Check the level shifter.
+- Do not use ESP32 3V3 for LED power.
+
+### Buttons not working
+
+- Check J3 wiring.
+- Check GPIO7–GPIO10.
+- Make sure buttons connect to GND when pressed.
+- Check firmware pull-ups.
+
+### Encoder weird
+
+- A → GPIO4
+- B → GPIO5
+- Press → GPIO6
+- Check GND
+- Check A/B are not swapped
+
+### Blank display
+
+- Check CM4 power.
+- Check HDMI cable.
+- Select the correct monitor input.
+- Make sure HDMI is connected to the CM4, not the ESP32.
+
+### Camera missing
+
+```bash
+ls /dev/video*
+v4l2-ctl --list-devices
+```
+
+Also check the USB cable and camera permissions.
+
+<img width="720" height="405" alt="dbaaffde-7425-47c0-8a2c-c609a0910c28_thumb" src="https://github.com/user-attachments/assets/a1f509bf-8de7-49b0-8c52-c1e05c549b99" />
+
+## Before Ordering the PCB
+
+Do not rush this part.
+
+- Check the ESP32 footprint.
+- Check module orientation.
+- Keep copper away from the antenna.
+- Use wide LED power tracks.
+- Check all connector pins.
+- Make sure 3V3, 5 V, and GND are not shorted.
+- Run KiCad ERC.
+- Run KiCad PCB DRC.
+- Fix serious errors before fabrication.
+
+A nice-looking 3D PCB does not automatically mean it works. It can still be electrically cursed.
+
+## Safety
+
+- Use proper power adapters.
+- Check polarity.
+- Do not connect 5 V UART.
+- Do not power LEDs from ESP32 3V3.
+- Check for shorts before powering.
+- Keep exposed mains wiring away from the project.
+
+## License
+
+Currently for educational and prototype use:)
