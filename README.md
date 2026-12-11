@@ -12,7 +12,7 @@ It does a LOT!
 
  •Have a mirror bounded by a wooden frame so that it stays like a normal mirror
 
- •But the cool part? It has a pcb integrated into that so It works 🌟Techy🌟
+ •But the cool part? It has a pcb integrated into that so It works TECHY
 
 <img width="720" height="405" alt="dbaaffde-7425-47c0-8a2c-c609a0910c28_thumb" src="https://github.com/user-attachments/assets/e9eceaa0-f093-467c-8a82-503da414fb69" />
 
