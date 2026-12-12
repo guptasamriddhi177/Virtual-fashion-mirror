@@ -36,6 +36,7 @@ Webcam = sees you
 Display = shows you
 LEDs = makes it look cool
 ```
+<img width="418" height="307" alt="a94078e7-67d6-4f71-951c-493fe7fcaee1_thumb" src="https://github.com/user-attachments/assets/c4753dc3-10e1-4efe-a429-70b6078e1b26" />
 
 
 ## Main Parts
