@@ -150,6 +150,8 @@ pio device monitor -b 115200
 
 The ESP32 controls the buttons, encoder, LEDs, and talks to the CM4.
 
+<img width="678" height="531" alt="388530f6-bbba-4ab6-951c-28515b9e3c50_thumb" src="https://github.com/user-attachments/assets/064a7e95-e490-445f-be34-8fbe3b17bcb9" />
+
 ## Backup Flashing
 
 If USB flashing acts weird, use J5 with a **3.3 V USB-UART adapter**.
