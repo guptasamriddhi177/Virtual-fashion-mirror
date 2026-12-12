@@ -1,4 +1,4 @@
-(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "9d1a47c0-f3b8-42ad-93a6-a15c155f9ff3") (paper "A3")
+(kicad_sch (version 20250114)) (uuid "9d1a47c0-f3b8-42ad-93a6-a15c155f9ff3") (paper "A3")
 (lib_symbols
 (symbol "vestra:Conn_01x22" (exclude_from_sim no) (in_bom yes) (on_board yes)
 (property "Reference" "J" (at 0 4 0) (effects (font (size 1.27 1.27))))
