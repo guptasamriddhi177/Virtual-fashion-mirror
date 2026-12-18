@@ -4,9 +4,7 @@ VESTRA is basically a smart mirror project.
 
 It uses a camera to capture you, shows the output on a display, and lets you control stuff using buttons, a rotary knob, and RGB LEDs.
 
-![69834ad6-1184-4e90-9233-7c168f3df10e_thumb](https://github.com/user-attachments/assets/96daa467-923a-439b-a203-4f035fcef681)
-
-<img width="720" height="1246" alt="2bedc36e-471a-4ac8-b58b-6381081e9cb5_thumb" src="https://github.com/user-attachments/assets/f695cd82-e5f9-4318-aa32-27c8b5216100" />
+<img width="960" height="720" alt="8897d81c-76fe-428e-9779-38f7913f413c_thumb" src="https://github.com/user-attachments/assets/956fdb53-4955-4f52-87b6-1d0392e0b1fc" />
 
 ## How It Works
 
@@ -40,7 +38,7 @@ LEDs = makes it look cool
 
 **Checkout the CAD here!**
 
-https://cad.onshape.com/documents/a74d358755d6e69e9d191daa/w/59ebbddbbf8d1ff5d2114749/e/ec3c1e34326b81e2ff5cb4d2?renderMode=0&uiState=6b252a11355ea24abf79f8af
+https://cad.onshape.com/documents/1050bd4ccf2c1cb28ac80069/w/8e19e3af528c66a67a0540fc/e/f99486ec469ad4f8596701e8?renderMode=0&uiState=6b25712058b6f01d3903ccb5
 
 ## Main Parts
 
