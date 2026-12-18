@@ -38,6 +38,9 @@ LEDs = makes it look cool
 ```
 <img width="418" height="307" alt="a94078e7-67d6-4f71-951c-493fe7fcaee1_thumb" src="https://github.com/user-attachments/assets/c4753dc3-10e1-4efe-a429-70b6078e1b26" />
 
+**Checkout the CAD here!**
+
+https://cad.onshape.com/documents/a74d358755d6e69e9d191daa/w/59ebbddbbf8d1ff5d2114749/e/ec3c1e34326b81e2ff5cb4d2?renderMode=0&uiState=6b252a11355ea24abf79f8af
 
 ## Main Parts
 
